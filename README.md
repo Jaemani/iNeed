@@ -4,6 +4,29 @@ This is a new [**React Native**](https://reactnative.dev) project, bootstrapped 
 
 > **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
 
+## Development environment
+
+- React Native `0.86.0`
+- Node `22.23.0` (`.nvmrc` and `.node-version` are included)
+- JDK `17`
+- Android SDK `36`, Build Tools `36.0.0`, NDK `27.1.12297006`
+- CocoaPods via Bundler: `bundle exec pod install --project-directory=ios`
+- Xcode `16.1` or newer is required for iOS builds
+
+Useful commands:
+
+```sh
+npm start
+npm run android
+npm run ios
+npm run web
+npm run web:build
+npm test
+npm run lint
+```
+
+For SSH/local browser preview, run `npm run web` and open the forwarded `5173` port.
+
 ## Step 1: Start Metro
 
 First, you will need to run **Metro**, the JavaScript build tool for React Native.

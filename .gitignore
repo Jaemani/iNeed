@@ -57,6 +57,7 @@ pnpm-debug.log*
 
 # Bundle artifact
 *.jsbundle
+dist/
 
 # Ruby/CocoaPods
 **/Pods/
