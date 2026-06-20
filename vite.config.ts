@@ -7,9 +7,7 @@ export default defineConfig({
     __DEV__: JSON.stringify(process.env.NODE_ENV !== 'production'),
   },
   resolve: {
-    alias: {
-      'react-native': 'react-native-web',
-    },
+    alias: [{ find: /^react-native$/, replacement: 'react-native-web' }],
     extensions: [
       '.web.tsx',
       '.web.ts',
@@ -25,5 +23,8 @@ export default defineConfig({
   server: {
     host: '0.0.0.0',
     port: 5173,
+  },
+  optimizeDeps: {
+    exclude: ['react-native', 'react-native-safe-area-context'],
   },
 });
