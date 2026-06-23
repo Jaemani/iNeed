@@ -1,0 +1,23 @@
+<!-- @dsCard group="Brand" viewport="700x220" name="Logo" subtitle="iNeed wordmark — Korean (아이니드) and English (ineed). Pink i, sky-blue body." -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; font-family: var(--font-family-base); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); padding: var(--space-5); }
+  .tile { border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; height: 150px; position: relative; }
+  .light { background: var(--color-surface); border: var(--border); }
+  .tinted { background: var(--primary-50); border: 1px solid var(--primary-100); }
+  .tile img { max-width: 64%; max-height: 64%; }
+  .cap { position: absolute; left: 12px; bottom: 10px; font-size: 11px; color: var(--color-text-tertiary); font-weight: 700; }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="tile light"><img src="../assets/logos/ineed-logo-en.png" alt="ineed logo" /><span class="cap">EN · ineed</span></div>
+    <div class="tile tinted"><img src="../assets/logos/ineed-logo-kr.png" alt="아이니드 로고" /><span class="cap">KR · 아이니드</span></div>
+  </div>
+</body>
+</html>

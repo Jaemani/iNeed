@@ -1,0 +1,29 @@
+/* iNeed — Webfonts
+   Pretendard: a modern Korean + Latin sans-serif. Friendly, geometric, highly
+   legible at UI sizes. We ship three weights (Light 300, Medium 500, Bold 700).
+   NOTE: Regular (400) and SemiBold (600) binaries were not provided — the
+   browser maps those requests to the nearest available weight. */
+
+@font-face {
+  font-family: "Pretendard";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../assets/fonts/Pretendard-Light.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Pretendard";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/Pretendard-Medium.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Pretendard";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/Pretendard-Bold.woff") format("woff");
+}

@@ -1,0 +1,26 @@
+<!-- @dsCard group="Type" viewport="700x150" name="Font Weights" subtitle="Pretendard ships in three weights: Light 300, Medium 500, Bold 700." -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; font-family: var(--font-family-base); background: var(--color-surface); color: var(--color-text-primary); }
+  .row { display: flex; gap: var(--space-4); padding: var(--space-5); }
+  .col { flex: 1; }
+  .big { font-size: 40px; line-height: 1.1; }
+  .l { font-weight: 300; }
+  .m { font-weight: 500; }
+  .b { font-weight: 700; }
+  .cap { margin-top: var(--space-2); font-size: 12px; color: var(--color-text-tertiary); font-weight: 500; }
+  .cap b { color: var(--color-text-secondary); }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="col"><div class="big l">아이니드 Aa 한글</div><div class="cap"><b>Light</b> · 300 — caption, helper</div></div>
+    <div class="col"><div class="big m">아이니드 Aa 한글</div><div class="cap"><b>Medium</b> · 500 — body, default</div></div>
+    <div class="col"><div class="big b">아이니드 Aa 한글</div><div class="cap"><b>Bold</b> · 700 — headings, labels</div></div>
+  </div>
+</body>
+</html>

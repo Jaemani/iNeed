@@ -1,0 +1,67 @@
+<!-- @dsCard group="Components" viewport="700x440" name="Feedback — Badge, Chip, Tooltip, Toast, Skeleton" subtitle="Status, filters, hints, transient messages, loading." -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  body { margin: 0; font-family: var(--font-family-base); background: var(--color-bg); }
+  #root { padding: var(--space-6); }
+  .lbl { font-size: 11px; font-weight: 700; color: var(--color-text-tertiary); text-transform: uppercase; letter-spacing: .05em; margin: var(--space-4) 0 var(--space-2); }
+  .row { display: flex; gap: var(--space-2); align-items: center; flex-wrap: wrap; }
+  .stack { display: flex; flex-direction: column; gap: var(--space-2); }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+  const { Badge, Chip, Tooltip, Toast, Skeleton, IconButton, Icon } = window.INeedDesignSystem_a33be3;
+  function Demo() {
+    const [sel, setSel] = React.useState("출산");
+    return (
+      <div>
+        <div class="lbl">Badge</div>
+        <div class="row">
+          <Badge tone="primary">D-7</Badge>
+          <Badge tone="success" dot>신청 가능</Badge>
+          <Badge tone="warning" dot>마감 임박</Badge>
+          <Badge tone="danger">신청 마감</Badge>
+          <Badge tone="accent" variant="solid">NEW</Badge>
+          <Badge tone="neutral">예정</Badge>
+        </div>
+        <div class="lbl">Chip · 카테고리 필터</div>
+        <div class="row">
+          {["전체","출산","양육","의료","주거"].map(c => (
+            <Chip key={c} selected={sel===c} onClick={()=>setSel(c)}>{c}</Chip>
+          ))}
+          <Chip onRemove={()=>{}} leftIcon={<Icon name="map-pin" size={15} />}>강남구</Chip>
+        </div>
+        <div class="lbl">Tooltip</div>
+        <div class="row">
+          <Tooltip label="소득 구간은 건강보험료 기준이에요"><IconButton name="info" variant="soft" aria-label="도움말" /></Tooltip>
+        </div>
+        <div class="lbl">Toast</div>
+        <div class="stack">
+          <Toast tone="success" title="신청 알림을 켰어요" message="기간이 시작되면 알려드릴게요." onClose={()=>{}} />
+          <Toast tone="warning" title="마감이 3일 남았어요" message="첫만남 이용권 신청" onClose={()=>{}} />
+        </div>
+        <div class="lbl">Skeleton</div>
+        <div class="row" style={{alignItems:"flex-start"}}>
+          <Skeleton variant="circle" width={48} />
+          <div class="stack" style={{flex:1}}>
+            <Skeleton variant="text" width="60%" />
+            <Skeleton variant="text" width="90%" />
+            <Skeleton variant="rect" height={40} />
+          </div>
+        </div>
+      </div>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById("root")).render(<Demo />);
+</script>
+</body>
+</html>

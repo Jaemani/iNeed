@@ -1,0 +1,65 @@
+/* iNeed — Typography tokens
+   Family: Pretendard for everything (Korean + Latin). Friendly, rounded-feeling
+   geometric sans. We ship 3 weights: Light 300, Medium 500, Bold 700.
+
+   Scale (8 roles, seed-stage). Sizes in px for predictable rendering across
+   the app's fixed-width mobile frames; line-heights unitless. */
+
+:root {
+  /* Family */
+  --font-family-base: "Pretendard", -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+
+  /* Weights (only these three are shipped) */
+  --font-weight-light:  300;
+  --font-weight-medium: 500;
+  --font-weight-bold:   700;
+
+  /* ---- Display ---- (splash / hero numbers) */
+  --display-size:   34px;
+  --display-weight: var(--font-weight-bold);
+  --display-line:   1.18; /* @kind other */
+  --display-spacing: -0.02em; /* @kind other */
+
+  /* ---- Heading 1 ---- (screen title) */
+  --h1-size:   26px;
+  --h1-weight: var(--font-weight-bold);
+  --h1-line:   1.25; /* @kind other */
+  --h1-spacing: -0.015em; /* @kind other */
+
+  /* ---- Heading 2 ---- (section title) */
+  --h2-size:   21px;
+  --h2-weight: var(--font-weight-bold);
+  --h2-line:   1.3; /* @kind other */
+  --h2-spacing: -0.01em; /* @kind other */
+
+  /* ---- Heading 3 ---- (card title) */
+  --h3-size:   17px;
+  --h3-weight: var(--font-weight-bold);
+  --h3-line:   1.4; /* @kind other */
+  --h3-spacing: -0.005em; /* @kind other */
+
+  /* ---- Body ---- (default reading text) */
+  --body-size:   15px;
+  --body-weight: var(--font-weight-medium);
+  --body-line:   1.6; /* @kind other */
+  --body-spacing: 0; /* @kind other */
+
+  /* ---- Body Small ---- (dense / secondary text) */
+  --body-sm-size:   13px;
+  --body-sm-weight: var(--font-weight-medium);
+  --body-sm-line:   1.55; /* @kind other */
+  --body-sm-spacing: 0; /* @kind other */
+
+  /* ---- Label ---- (buttons, field labels, chips) */
+  --label-size:   14px;
+  --label-weight: var(--font-weight-bold);
+  --label-line:   1.2; /* @kind other */
+  --label-spacing: 0.005em; /* @kind other */
+
+  /* ---- Caption ---- (timestamps, helper text, meta) */
+  --caption-size:   12px;
+  --caption-weight: var(--font-weight-medium);
+  --caption-line:   1.4; /* @kind other */
+  --caption-spacing: 0.01em; /* @kind other */
+}

@@ -1,0 +1,25 @@
+<!-- @dsCard group="Spacing" viewport="700x160" name="Radius" subtitle="Soft, rounded. sm 8 · md 12 · lg 16 · xl 24 · full." -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; font-family: var(--font-family-base); background: var(--color-surface); color: var(--color-text-primary); }
+  .row { display: flex; gap: var(--space-5); padding: var(--space-5); align-items: flex-start; }
+  .item { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); }
+  .sq { width: 84px; height: 84px; background: var(--primary-100); border: 1.5px solid var(--primary-300); }
+  .val { font-size: 12px; font-weight: 700; }
+  .tok { font-size: 10px; color: var(--color-text-tertiary); }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="item"><div class="sq" style="border-radius:var(--radius-sm)"></div><span class="val">8</span><span class="tok">radius-sm</span></div>
+    <div class="item"><div class="sq" style="border-radius:var(--radius-md)"></div><span class="val">12</span><span class="tok">radius-md</span></div>
+    <div class="item"><div class="sq" style="border-radius:var(--radius-lg)"></div><span class="val">16</span><span class="tok">radius-lg</span></div>
+    <div class="item"><div class="sq" style="border-radius:var(--radius-xl)"></div><span class="val">24</span><span class="tok">radius-xl</span></div>
+    <div class="item"><div class="sq" style="border-radius:var(--radius-full)"></div><span class="val">full</span><span class="tok">radius-full</span></div>
+  </div>
+</body>
+</html>

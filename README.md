@@ -27,6 +27,10 @@ npm run lint
 
 For SSH/local browser preview, run `npm run web` and open the forwarded `5173` port.
 
+## Design source
+
+`iNeed_Design_System/` is the Claude Design export snapshot for design-system v0.1. Keep it as source/reference material. Product code should use the React Native tokens and components under `src/design-system/` instead of importing generated export files directly.
+
 ## Step 1: Start Metro
 
 First, you will need to run **Metro**, the JavaScript build tool for React Native.

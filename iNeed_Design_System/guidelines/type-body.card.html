@@ -1,0 +1,27 @@
+<!-- @dsCard group="Type" viewport="700x240" name="Body, Label & Caption" subtitle="Reading and UI text roles. Body Medium, Label Bold, Caption Light." -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; font-family: var(--font-family-base); background: var(--color-surface); color: var(--color-text-primary); }
+  .wrap { padding: var(--space-5); display: flex; flex-direction: column; gap: var(--space-4); }
+  .row { display: flex; align-items: baseline; gap: var(--space-4); }
+  .meta { flex: 0 0 120px; font-size: 11px; color: var(--color-text-tertiary); font-weight: 500; }
+  .meta b { display: block; color: var(--color-text-secondary); font-size: 12px; }
+  .body { font-size: var(--body-size); font-weight: var(--body-weight); line-height: var(--body-line); max-width: 420px; }
+  .bodysm { font-size: var(--body-sm-size); font-weight: var(--body-sm-weight); line-height: var(--body-sm-line); color: var(--color-text-secondary); max-width: 420px; }
+  .label { font-size: var(--label-size); font-weight: var(--label-weight); line-height: var(--label-line); letter-spacing: var(--label-spacing); }
+  .caption { font-size: var(--caption-size); font-weight: var(--caption-weight); line-height: var(--caption-line); letter-spacing: var(--caption-spacing); color: var(--color-text-tertiary); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="row"><div class="meta"><b>Body</b>15 · Medium</div><div class="body">소득 구간과 자녀 연령에 맞춰 신청할 수 있는 지원금만 모아서 보여드려요.</div></div>
+    <div class="row"><div class="meta"><b>Body Small</b>13 · Medium</div><div class="bodysm">관할 지자체 기준이 바뀌면 일정이 자동으로 업데이트됩니다.</div></div>
+    <div class="row"><div class="meta"><b>Label</b>14 · Bold</div><div class="label">신청하러 가기</div></div>
+    <div class="row"><div class="meta"><b>Caption</b>12 · Light</div><div class="caption">마지막 업데이트 · 6월 23일 오전 9:14</div></div>
+  </div>
+</body>
+</html>

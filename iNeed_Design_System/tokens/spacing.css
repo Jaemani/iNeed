@@ -1,0 +1,29 @@
+/* iNeed — Spacing scale
+   Base unit = 4px. Use these tokens for padding, margin, and gap so screens
+   never drift to arbitrary values (13px, 27px, …). */
+
+:root {
+  --space-0:  0;
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-14: 56px;
+  --space-16: 64px;
+
+  /* Card padding presets */
+  --card-pad-compact:  var(--space-3);
+  --card-pad-default:  var(--space-4);
+  --card-pad-spacious: var(--space-6);
+
+  /* Common layout rhythm */
+  --gap-tight:  var(--space-2);
+  --gap-base:   var(--space-3);
+  --gap-loose:  var(--space-5);
+  --screen-gutter: var(--space-5); /* mobile screen side padding */
+}

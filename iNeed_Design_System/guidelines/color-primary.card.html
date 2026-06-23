@@ -1,0 +1,30 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Primary — Sky Blue" subtitle="Calm primary. 300 is the brand Sky Blue; 600 is the bold solid CTA." -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; font-family: var(--font-family-base); background: var(--color-surface); }
+  .row { display: flex; gap: var(--space-2); padding: var(--space-5); }
+  .sw { flex: 1; display: flex; flex-direction: column; gap: var(--space-2); }
+  .chip { height: 64px; border-radius: var(--radius-md); border: 1px solid rgba(0,0,0,0.04); }
+  .name { font-size: 11px; font-weight: 700; color: var(--color-text-primary); }
+  .hex { font-size: 11px; color: var(--color-text-tertiary); }
+  .tag { font-size: 9px; font-weight: 700; color: var(--primary-700); letter-spacing: .04em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="sw"><div class="chip" style="background:var(--primary-50)"></div><div class="name">50</div><div class="hex">#E8FBFF</div></div>
+    <div class="sw"><div class="chip" style="background:var(--primary-100)"></div><div class="name">100</div><div class="hex">#CBF4FC</div></div>
+    <div class="sw"><div class="chip" style="background:var(--primary-200)"></div><div class="name">200</div><div class="hex">#9FEAF7</div></div>
+    <div class="sw"><div class="chip" style="background:var(--primary-300)"></div><div class="name">300</div><div class="hex">#6FDCF0</div><div class="tag">Brand</div></div>
+    <div class="sw"><div class="chip" style="background:var(--primary-400)"></div><div class="name">400</div><div class="hex">#38C8E6</div></div>
+    <div class="sw"><div class="chip" style="background:var(--primary-500)"></div><div class="name">500</div><div class="hex">#14B2D8</div></div>
+    <div class="sw"><div class="chip" style="background:var(--primary-600)"></div><div class="name">600</div><div class="hex">#0E97BE</div><div class="tag">CTA</div></div>
+    <div class="sw"><div class="chip" style="background:var(--primary-700)"></div><div class="name">700</div><div class="hex">#0B83A6</div></div>
+    <div class="sw"><div class="chip" style="background:var(--primary-800)"></div><div class="name">800</div><div class="hex">#0A6682</div></div>
+  </div>
+</body>
+</html>

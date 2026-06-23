@@ -1,0 +1,39 @@
+<!-- @dsCard group="Colors" viewport="700x180" name="Semantic — Surface & Text" subtitle="How background, surface, and text tones layer in the app." -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; font-family: var(--font-family-base); }
+  .stage { padding: var(--space-5); background: var(--color-bg); display: flex; gap: var(--space-4); }
+  .panel { flex: 1; background: var(--color-surface); border: var(--border); border-radius: var(--radius-lg); padding: var(--space-4); box-shadow: var(--shadow-subtle); }
+  .subtle { background: var(--color-surface-subtle); border-radius: var(--radius-md); padding: var(--space-3); margin-top: var(--space-3); }
+  .t1 { color: var(--color-text-primary); font-size: 15px; font-weight: 700; }
+  .t2 { color: var(--color-text-secondary); font-size: 13px; font-weight: 500; margin-top: 4px; }
+  .t3 { color: var(--color-text-tertiary); font-size: 12px; margin-top: 4px; }
+  .legend { flex: 0 0 200px; display: flex; flex-direction: column; gap: var(--space-2); font-size: 11px; color: var(--color-text-secondary); }
+  .legend b { color: var(--color-text-primary); }
+  .dot { display: inline-block; width: 12px; height: 12px; border-radius: 3px; border: 1px solid var(--color-border); vertical-align: -1px; margin-right: 6px; }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="panel">
+      <div class="t1">육아휴직 급여 신청</div>
+      <div class="t2">신청 가능 기간이 곧 시작됩니다.</div>
+      <div class="subtle">
+        <div class="t3">관할: 서울특별시 강남구 · 소득 3구간</div>
+      </div>
+    </div>
+    <div class="legend">
+      <div><span class="dot" style="background:var(--color-bg)"></span><b>bg</b> — app background</div>
+      <div><span class="dot" style="background:var(--color-surface)"></span><b>surface</b> — cards</div>
+      <div><span class="dot" style="background:var(--color-surface-subtle)"></span><b>surface-subtle</b></div>
+      <div><span class="dot" style="background:var(--color-text-primary)"></span><b>text-primary</b></div>
+      <div><span class="dot" style="background:var(--color-text-secondary)"></span><b>text-secondary</b></div>
+      <div><span class="dot" style="background:var(--color-text-tertiary)"></span><b>text-tertiary</b></div>
+    </div>
+  </div>
+</body>
+</html>

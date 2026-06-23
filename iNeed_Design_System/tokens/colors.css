@@ -1,0 +1,126 @@
+/* iNeed — Color tokens
+   Brand: soft, pastel, caring. Sky-blue is the calm primary; warm-pink the
+   accent for highlights and the brand mark. Neutrals are tinted slightly cool
+   so white surfaces sit warmly against the sky-blue background.
+
+   Source palette (provided):
+     Sky Blue  #89D4E5   Pale Blue #C3E1E5   White #FFFFFF   Warm Pink #FBA9DE
+*/
+
+:root {
+  /* ---- Primary scale (Sky Blue, hue ~192) — brightened ---- */
+  --primary-50:  #E8FBFF;
+  --primary-100: #CBF4FC;
+  --primary-200: #9FEAF7;
+  --primary-300: #6FDCF0; /* brand Sky Blue, brightened */
+  --primary-400: #38C8E6;
+  --primary-500: #14B2D8;
+  --primary-600: #0E97BE;
+  --primary-700: #0B83A6;
+  --primary-800: #0A6682;
+
+  /* ---- Accent scale (Warm Pink, hue ~322) — brightened ---- */
+  --accent-50:  #FFF0FB;
+  --accent-100: #FFDAF4;
+  --accent-200: #FFBEEC;
+  --accent-300: #FF9DE6; /* brand Warm Pink, brightened */
+  --accent-400: #FD6FD6;
+  --accent-500: #F546C4;
+  --accent-600: #DC2EA9;
+  --accent-700: #B12686;
+
+  /* ---- Neutral scale (cool slate) ---- */
+  --neutral-0:   #FFFFFF;
+  --neutral-50:  #F4FAFC;
+  --neutral-100: #EAF1F4;
+  --neutral-200: #DCE7EB;
+  --neutral-300: #C4D5DA;
+  --neutral-400: #9DB2B9;
+  --neutral-500: #748A91;
+  --neutral-600: #556A71;
+  --neutral-700: #3B4F55;
+  --neutral-800: #28383D;
+  --neutral-900: #1A2A2F;
+
+  /* ---- Semantic: status — brightened ---- */
+  --red-100:    #FFE3E4;
+  --red-300:    #FF9DA0;
+  --red-500:    #F2545B;
+  --red-600:    #D63A41;
+
+  --green-100:  #D6F7E5;
+  --green-300:  #79E3A8;
+  --green-500:  #1FBE76;
+  --green-600:  #149860;
+
+  --amber-100:  #FFF1D0;
+  --amber-300:  #FCD675;
+  --amber-500:  #F7A81E;
+  --amber-600:  #D98911;
+
+  /* ===================================================================
+     SEMANTIC ALIASES — use these in components, not raw scale values.
+     =================================================================== */
+
+  /* Surfaces & background */
+  --color-bg:             var(--neutral-50);
+  --color-surface:        var(--neutral-0);
+  --color-surface-subtle: var(--primary-50);
+  --color-surface-sunken: var(--neutral-100);
+
+  /* Text */
+  --color-text-primary:   var(--neutral-900);
+  --color-text-secondary: var(--neutral-600);
+  --color-text-tertiary:  var(--neutral-500);
+  --color-text-inverse:   var(--neutral-0);
+  --color-text-on-primary: var(--primary-800);  /* dark text on sky fills */
+  --color-text-on-accent:  var(--accent-700);   /* dark text on pink fills */
+
+  /* Borders */
+  --color-border:        var(--neutral-200);
+  --color-border-strong: var(--neutral-300);
+  --color-border-focus:  var(--primary-500);
+
+  /* Primary action (calm sky CTA — soft fill, dark legible text) */
+  --color-primary:            var(--primary-300);
+  --color-primary-hover:      var(--primary-400);
+  --color-primary-active:     var(--primary-500);
+  --color-primary-text:       var(--primary-800);
+  --color-primary-soft:       var(--primary-100);
+  --color-primary-soft-hover: var(--primary-200);
+  --color-primary-soft-text:  var(--primary-700);
+  --color-primary-border:     var(--primary-200);
+
+  /* Bold action (deep teal — solid fill, white text, high emphasis) */
+  --color-primary-bold:        var(--primary-600);
+  --color-primary-bold-hover:  var(--primary-700);
+  --color-primary-bold-text:   var(--neutral-0);
+
+  /* Accent (pink — selected dates, brand highlights, secondary CTAs) */
+  --color-accent:            var(--accent-300);
+  --color-accent-hover:      var(--accent-400);
+  --color-accent-active:     var(--accent-500);
+  --color-accent-text:       var(--accent-700);
+  --color-accent-soft:       var(--accent-100);
+  --color-accent-soft-text:  var(--accent-700);
+  --color-accent-border:     var(--accent-200);
+
+  /* Status: danger / success / warning */
+  --color-danger:        var(--red-500);
+  --color-danger-hover:  var(--red-600);
+  --color-danger-soft:   var(--red-100);
+  --color-danger-text:   var(--red-600);
+
+  --color-success:       var(--green-500);
+  --color-success-hover: var(--green-600);
+  --color-success-soft:  var(--green-100);
+  --color-success-text:  var(--green-600);
+
+  --color-warning:       var(--amber-500);
+  --color-warning-hover: var(--amber-600);
+  --color-warning-soft:  var(--amber-100);
+  --color-warning-text:  var(--amber-600);
+
+  /* Focus ring */
+  --color-focus-ring: color-mix(in srgb, var(--primary-500) 45%, transparent);
+}

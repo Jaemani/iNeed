@@ -1,0 +1,29 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Accent — Warm Pink" subtitle="Brand highlight. Selected dates, badges, the iNeed mark. 300 is brand." -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; font-family: var(--font-family-base); background: var(--color-surface); }
+  .row { display: flex; gap: var(--space-2); padding: var(--space-5); }
+  .sw { flex: 1; display: flex; flex-direction: column; gap: var(--space-2); }
+  .chip { height: 64px; border-radius: var(--radius-md); border: 1px solid rgba(0,0,0,0.04); }
+  .name { font-size: 11px; font-weight: 700; color: var(--color-text-primary); }
+  .hex { font-size: 11px; color: var(--color-text-tertiary); }
+  .tag { font-size: 9px; font-weight: 700; color: var(--accent-700); letter-spacing: .04em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="sw"><div class="chip" style="background:var(--accent-50)"></div><div class="name">50</div><div class="hex">#FFF0FB</div></div>
+    <div class="sw"><div class="chip" style="background:var(--accent-100)"></div><div class="name">100</div><div class="hex">#FFDAF4</div></div>
+    <div class="sw"><div class="chip" style="background:var(--accent-200)"></div><div class="name">200</div><div class="hex">#FFBEEC</div></div>
+    <div class="sw"><div class="chip" style="background:var(--accent-300)"></div><div class="name">300</div><div class="hex">#FF9DE6</div><div class="tag">Brand</div></div>
+    <div class="sw"><div class="chip" style="background:var(--accent-400)"></div><div class="name">400</div><div class="hex">#FD6FD6</div></div>
+    <div class="sw"><div class="chip" style="background:var(--accent-500)"></div><div class="name">500</div><div class="hex">#F546C4</div></div>
+    <div class="sw"><div class="chip" style="background:var(--accent-600)"></div><div class="name">600</div><div class="hex">#DC2EA9</div></div>
+    <div class="sw"><div class="chip" style="background:var(--accent-700)"></div><div class="name">700</div><div class="hex">#B12686</div><div class="tag">Text</div></div>
+  </div>
+</body>
+</html>

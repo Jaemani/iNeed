@@ -1,0 +1,30 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Neutrals" subtitle="Cool-tinted slate. Text, borders, sunken surfaces." -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; font-family: var(--font-family-base); background: var(--color-surface); }
+  .row { display: flex; gap: var(--space-2); padding: var(--space-5); }
+  .sw { flex: 1; display: flex; flex-direction: column; gap: var(--space-2); }
+  .chip { height: 64px; border-radius: var(--radius-md); border: 1px solid var(--color-border); }
+  .name { font-size: 11px; font-weight: 700; color: var(--color-text-primary); }
+  .hex { font-size: 10px; color: var(--color-text-tertiary); }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="sw"><div class="chip" style="background:var(--neutral-0)"></div><div class="name">0</div><div class="hex">#FFFFFF</div></div>
+    <div class="sw"><div class="chip" style="background:var(--neutral-50)"></div><div class="name">50</div><div class="hex">#F4FAFC</div></div>
+    <div class="sw"><div class="chip" style="background:var(--neutral-100)"></div><div class="name">100</div><div class="hex">#EAF1F4</div></div>
+    <div class="sw"><div class="chip" style="background:var(--neutral-200)"></div><div class="name">200</div><div class="hex">#DCE7EB</div></div>
+    <div class="sw"><div class="chip" style="background:var(--neutral-300)"></div><div class="name">300</div><div class="hex">#C4D5DA</div></div>
+    <div class="sw"><div class="chip" style="background:var(--neutral-400)"></div><div class="name">400</div><div class="hex">#9DB2B9</div></div>
+    <div class="sw"><div class="chip" style="background:var(--neutral-500)"></div><div class="name">500</div><div class="hex">#748A91</div></div>
+    <div class="sw"><div class="chip" style="background:var(--neutral-600)"></div><div class="name">600</div><div class="hex">#556A71</div></div>
+    <div class="sw"><div class="chip" style="background:var(--neutral-700)"></div><div class="name">700</div><div class="hex">#3B4F55</div></div>
+    <div class="sw"><div class="chip" style="background:var(--neutral-900)"></div><div class="name">900</div><div class="hex">#1A2A2F</div></div>
+  </div>
+</body>
+</html>

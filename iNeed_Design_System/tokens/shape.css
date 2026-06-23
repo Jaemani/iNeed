@@ -1,0 +1,42 @@
+/* iNeed — Shape tokens: radius, border, shadow.
+   The brand reads soft and rounded (see the pill-shaped logo strokes and the
+   ~20px-radius palette swatches). Generous radii + gentle, blue-tinted shadows. */
+
+:root {
+  /* ---- Radius ---- */
+  --radius-sm:   8px;   /* chips, inputs, small controls */
+  --radius-md:   12px;  /* buttons, inner tiles */
+  --radius-lg:   16px;  /* cards */
+  --radius-xl:   24px;  /* sheets, large surfaces, modals */
+  --radius-full: 9999px;/* pills, avatars, switches */
+
+  /* ---- Border widths ---- */
+  --border-default: 1px;
+  --border-strong:  1.5px;
+  --border-focus:   2px;
+
+  /* Convenience composed borders */
+  --border:        var(--border-default) solid var(--color-border);
+  --border-em:     var(--border-strong) solid var(--color-border-strong);
+
+  /* ---- Shadows ---- (cool, blue-tinted, low spread) */
+  --shadow-subtle:
+    0 1px 2px rgba(28, 86, 103, 0.06),
+    0 1px 3px rgba(28, 86, 103, 0.05);
+  --shadow-floating:
+    0 4px 10px rgba(28, 86, 103, 0.08),
+    0 2px 4px rgba(28, 86, 103, 0.06);
+  --shadow-modal:
+    0 16px 40px rgba(28, 86, 103, 0.18),
+    0 4px 12px rgba(28, 86, 103, 0.10);
+
+  /* Focus ring shadow (used with outline-style focus) */
+  --shadow-focus: 0 0 0 3px var(--color-focus-ring);
+
+  /* ---- Motion ---- (calm, no bounce) */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1); /* @kind other */
+  --ease-out:      cubic-bezier(0.16, 1, 0.3, 1); /* @kind other */
+  --duration-fast: 120ms; /* @kind other */
+  --duration-base: 200ms; /* @kind other */
+  --duration-slow: 320ms; /* @kind other */
+}
